@@ -1,44 +1,44 @@
-# Uashington de Souza Nunes
+![Uashington de Souza Nunes — Arquiteto de soluções, desenvolvedor full stack, consultor de TI e professor universitário](./perfil.svg)
 
-**Desenvolvedor Full Stack · PHP, Laravel e PostgreSQL**
+À frente da [DeltaKron Transformação Digital](https://www.deltakron.com.br/), lidero o desenvolvimento de **ERPs, CRMs e plataformas SaaS**. Junto com as equipes que vão usar o sistema, mapeio os processos e identifico o que vale a pena automatizar. Defino a arquitetura, modelo os dados, desenvolvo APIs e interfaces e acompanho o sistema em produção.
 
-Desenvolvo sistemas para gestão pública, contratos e finanças. Trabalho com PHP e Laravel desde 2017. Na DeltaKron, acompanho os projetos desde a análise das regras de negócio até a implantação em produção.
+Minha história com ERPs começou em **2007**, na implantação e no suporte aos usuários. Também administrei redes e servidores, supervisionei equipes técnicas e desenvolvi sistemas para o agronegócio e o setor público. Na **consultoria em TI**, ajudo empresas a decidir quando adaptar o software que já utilizam, integrar ferramentas ou desenvolver uma solução própria.
 
-Também sou professor universitário. Nas aulas de sistemas distribuídos e desenvolvimento seguro, trabalho com APIs REST em Laravel, autenticação e controle de acesso.
+## Tecnologias e práticas
 
-## Projetos e contribuições
+Trabalho com **PHP e Laravel desde 2017**. Também desenvolvo automações com **n8n** e integro modelos de **inteligência artificial** a fluxos de atendimento pelo WhatsApp Business.
 
-**Gestão de contratos públicos e privados · DeltaKron**  
-Implementei a rotina que calcula o valor mensal dos serviços a partir das medições de cada contrato. Modelei os dados em MySQL e desenvolvi as telas de gestão documental com Laravel, Livewire, Filament e Tailwind CSS.
+| Área | Tecnologias e práticas |
+| :--- | :--- |
+| **Back-end** | PHP, Laravel, Eloquent ORM, MVC, APIs REST e Python |
+| **Interfaces** | JavaScript, Vue.js, Livewire, Blade, Filament, HTML5, CSS e Tailwind CSS |
+| **Desktop** | Delphi (Object Pascal) |
+| **Dados** | SQL, PostgreSQL, MySQL, MariaDB, Oracle, Firebird e InterBase |
+| **Qualidade** | Testes automatizados, validação de dados, autenticação e autorização |
+| **Ferramentas** | Git, GitHub, Composer, Vite, VPS e CloudPanel |
+| **Gestão** | Análise de requisitos, coordenação técnica, Scrum e Kanban |
 
-**Sistemas de gestão pública · Mercato Assessoria**  
-Desenvolvi regras de negócio em PHP e Laravel, interfaces com Vue.js e JavaScript e consultas SQL em PostgreSQL e Firebird.
+## Projetos selecionados
 
-**ERP financeiro · DeltaKron**  
-Implementei o rateio de descontos e acréscimos em contas a pagar e a receber. Usei testes automatizados para conferir se a soma das parcelas correspondia ao valor total do lançamento.
+### Gestão de contratos e serviços · DeltaKron
 
-<details>
-<summary>Exemplo de teste de rateio com valores fictícios</summary>
+Contratos públicos e privados podem adotar critérios diferentes para medir o mesmo serviço. Projetei um ERP que reúne contratos, equipes, documentos e medições. Implementei o motor que aplica as regras de cada contrato para calcular o valor mensal dos serviços prestados.
 
-Como distribuir um desconto de R$ 10,00 em três parcelas sem perder um centavo no arredondamento?
+`Laravel` `Livewire` `Filament` `Tailwind CSS` `MySQL`
 
-Neste exemplo, a divisão é feita em centavos. As primeiras parcelas recebem um centavo adicional enquanto houver resto.
+### Outros projetos
 
-| Desconto | Parcelas | Distribuição esperada |
-| ---: | ---: | :--- |
-| R$ 10,00 | 3 | R$ 3,34 + R$ 3,33 + R$ 3,33 |
-| R$ 0,02 | 3 | R$ 0,01 + R$ 0,01 + R$ 0,00 |
-| R$ 12,00 | 3 | R$ 4,00 + R$ 4,00 + R$ 4,00 |
+- **Gestão empresarial · DeltaKron** — Implementei rotinas de contas a pagar e a receber, controle de estoque e operações em lote, com testes automatizados para as regras financeiras.
+- **Crédito · SISPCARD** — Criei um sistema que calcula limites de crédito para servidores municipais, registra compras parceladas e gera relatórios de repasses aos lojistas.
+- **Agronegócio · Unisystem** — Implementei rotinas de gestão para laboratórios de sementes e de nematologia em um ERP com Delphi e Oracle.
+- **Gestão pública · Mercato Assessoria** — Desenvolvi aplicações web em Laravel e Vue.js, mantive sistemas em Delphi e escrevi consultas SQL para PostgreSQL e Firebird.
+- **Eventos e infoprodutos · Brainnz** — Criei o painel administrativo, implementei permissões para produtores, alunos e administradores e implantei a plataforma em uma VPS.
+- **Presença digital · DeltaKron** — Crio sites e landing pages e configuro o acompanhamento de conversões com Google Analytics 4 e Google Tag Manager.
 
-Em cada cenário, o teste deve conferir o número de parcelas, a soma dos descontos e a diferença máxima de um centavo entre os valores distribuídos.
+## Docência e formação
 
-</details>
+Sou **professor universitário desde 2012**. Já lecionei programação em Java, bancos de dados e engenharia de software. Nas aulas de sistemas distribuídos e desenvolvimento seguro, oriento os alunos a criar APIs, integrar serviços e identificar riscos de segurança nas próprias aplicações.
 
-## Tecnologias
+Sou bacharel em **Ciência da Computação**, com MBA em **Governança de TI** e especialização em **Informática na Educação**.
 
-- **Back-end** · PHP, Laravel, Eloquent ORM, APIs REST e arquitetura MVC
-- **Front-end** · JavaScript, Vue.js, Blade, Livewire, Filament, HTML5 e Tailwind CSS
-- **Dados** · PostgreSQL, MySQL, MariaDB, Oracle e Firebird
-- **Desenvolvimento e implantação** · Git, GitHub, Composer, testes automatizados, VPS e CloudPanel
-
-[DeltaKron Transformação Digital](https://www.deltakron.com.br/) · [Currículo Lattes](http://lattes.cnpq.br/0758209125339044)
+[DeltaKron](https://www.deltakron.com.br/) · [Currículo Lattes](http://lattes.cnpq.br/0758209125339044)
